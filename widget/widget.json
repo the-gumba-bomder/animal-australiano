@@ -1,0 +1,29 @@
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "Animal Australiano",
+ "prompt": "Widget específico de fauna australiana a partir da versão final do Animal do Dia, com o mesmo visual e as mesmas funções, sem alterar o original: 2 animais por dia (um toque na foto alterna entre os dois), de 28/12/2026 a 27/04/2027, com foco em animais que dá para encontrar na região de Sydney. Change: cenários novos só da região de Sydney (mata de eucalipto, brejo, floresta de kelp, charneca costeira, mata úmida, costão e campo), feitos pelo Rafael, no lugar dos fundos com plantas de outros países, com os animais redistribuídos e recortes do cenário na frente do vidro. Change: nenhum recorte do cenário passa atrás de texto; no costão a pedra entra pelo canto direito do vidro, com o mesmo efeito do Animal do Dia.",
+ "look": {
+  "level": 3,
+  "style": "Clareira",
+  "manner": true,
+  "idea": "Os dois animais australianos de hoje",
+  "hero": "A fotografia real e o nome do animal",
+  "archetype": "picture",
+  "palette": "cores do cenário de cada bioma, vidro claro e creme",
+  "type": "título em Fraunces desenhada, textos em Figtree desenhada"
+ },
+ "hosts": [
+  "raw.githubusercontent.com",
+  "inaturalist-open-data.s3.amazonaws.com"
+ ],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "words": "2 animais por dia",
+   "every": 1440
+  }
+ ]
+}
